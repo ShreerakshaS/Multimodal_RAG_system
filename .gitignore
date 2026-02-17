@@ -205,3 +205,29 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# ===== PROJECT-SPECIFIC EXCLUSIONS =====
+
+# Data files (too large for GitHub)
+dataset/
+chroma_db/
+*.db
+*.sqlite
+
+# Large document files  
+*.pdf
+*.docx
+*.pptx
+*.csv
+*.xlsx
+*.xls
+
+# Model files
+.ollama/
+models/
+
+# Images
+*.png
+*.jpg
+*.jpeg
+*.gif
